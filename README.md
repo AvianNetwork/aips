@@ -23,3 +23,5 @@ Those proposing changes should consider that ultimately consent may rest with th
 | [12](aip-0012.md) | Applications | On-chain AI Attestation Anchoring | Avian Network Developers | Standards Track | Draft |
 | [13](aip-0013.md) | Applications | Decentralized AI Worker Attestations | Avian Network Developers | Standards Track | Draft |
 | [14](aip-0014.md) | Applications | Wallet and PSBT Intent Review Standard | Avian Network Developers | Standards Track | Draft |
+| [15](aip-0015.md) | Consensus (hard fork) | Lock-up Rewards — Non-Mining Distribution of the Reserved Supply | Craig Donnachie | Consensus | Draft |
+| [16](aip-0016.md) | Consensus (hard fork) | Stake Voting — Hybrid Proof-of-Work and Stake Distribution of the Reserved Supply | Craig Donnachie | Consensus | Draft |
